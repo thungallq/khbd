@@ -1,0 +1,8 @@
+{
+  "name": "Kế hoạch bài dạy số",
+  "description": "Ứng dụng hỗ trợ giáo viên xây dựng kế hoạch bài dạy theo công văn 5512 của Bộ GD&ĐT",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
